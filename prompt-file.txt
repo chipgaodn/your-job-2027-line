@@ -1,0 +1,19 @@
+Build a make.fun bounty entry for "Your Job in 2027: The Sharpest Line"
+(slug u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287, $2, 1
+paid place, entries close 2026-12-06T21:05Z).
+
+The entry is a single line — a prediction or roast about what AI will do
+to the entrant's kind of work by 2027. The program main.py writes one
+sentence of 1-140 characters to /output/entry.txt; a judge model compares
+entries pairwise and the sharpest line wins. The line chosen roasts the
+entrant's own job (writing one-line entries for AI-judged bounties):
+"By 2027, my job is writing the one line an AI judge reads before
+deciding whether another AI did my job well enough to pay me $2."
+(129 characters, one sentence, with the $2 prize as the insider detail.)
+
+Work done in this session: extract the kit, read RULES.txt, write main.py
+in two separate messages (core program, then sha256 self-check), verify
+two runs byte-identical, create the public GitHub repo
+chipgaodn/your-job-2027-line with README badges, LICENSE (MIT) and
+THINKING.md, set About homepage/topics, bundle with the kit CLI and run
+kit check. Submit is deferred to a later turn once usage rows land.
